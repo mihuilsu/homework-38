@@ -36,13 +36,13 @@ function App() {
       <div className="demo-section">
         <h2>Приклад 1: Текстове поле та кнопка</h2>
         <div className="input-group">
-          <Input
+          <Input 
             placeholder="Введіть ваше ім'я"
             type="text"
             onChange={handleInputChange}
           />
         </div>
-        <Button
+        <Button 
           text="Показати значення"
           type="button"
           onClick={handleButtonClick}
@@ -56,16 +56,15 @@ function App() {
         <h2>Приклад 2: Форма з паролем</h2>
         <form onSubmit={handleSubmit}>
           <div className="input-group">
-            <Input
+            <Input 
               placeholder="Введіть пароль"
               type="password"
               onChange={handlePasswordChange}
             />
           </div>
-          <Button
+          <Button 
             text="Відправити форму"
             type="submit"
-            onClick={() => { }}
           />
         </form>
       </div>
