@@ -2,6 +2,15 @@
 
 Це навчальний проект, створений за допомогою Vite та React, який демонструє використання власних компонентів Button та Input з props та обробниками подій.
 
+![React](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+---
+
 ## 📝 Опис проекту
 
 Проект включає два переосмислених компоненти:
@@ -10,17 +19,18 @@
 
 ## 🚀 Технології
 
-- React 18
+- React 19
 - Vite
 - JavaScript (ES6+)
+- HTML5
 - CSS3
 
 ## 📦 Встановлення
 
 1. Клонуйте репозиторій:
 ```bash
-git clone <посилання-на-ваш-репозиторій>
-cd my-react-app
+git clone https://github.com/mihuilsu/homework-38
+cd homework-38
 ```
 
 2. Встановіть залежності:
@@ -38,16 +48,16 @@ npm run dev
 ## 🏗️ Структура проекту
 
 ```
-my-react-app/
+homework-38/
 ├── src/
 │   ├── components/
 │   │   ├── Button.jsx      # Компонент кнопки
 │   │   └── Input.jsx       # Компонент поля введення
 │   ├── App.jsx             # Головний компонент
-│   ├── App.css             # Стилі додатку
 │   ├── main.jsx            # Точка входу
 │   └── index.css           # Глобальні стилі
 ├── package.json
+├── package-lock.json
 ├── README.md
 └── vite.config.js
 ```
@@ -66,35 +76,9 @@ Props:
 - `type` (string) - тип поля (text, password, email та ін.) [за замовчуванням: 'text']
 - `onChange` (function) - обробник зміни значення
 
-## 🌐 Деплоймент
-
-Проект можна розгорнути на:
-- **Vercel**: `npm run build` → підключити GitHub репозиторій
-- **Netlify**: `npm run build` → завантажити папку `dist`
-
-### Команди для білду:
-```bash
-npm run build    # Створити production білд
-npm run preview  # Переглянути білд локально
-```
-
-## 📚 Корисні команди
-
-```bash
-npm run dev      # Запустити сервер розробки
-npm run build    # Створити production білд
-npm run preview  # Переглянути production білд
-npm run lint     # Перевірити код за допомогою ESLint
-```
-
 ## 🔗 Посилання
 
-- **Демо-версія**: [посилання на Vercel/Netlify]
-- **Репозиторій**: [посилання на GitHub]
-
-## 👨‍💻 Автор
-
-[Ваше ім'я]
+- **Демо-версія**: [посилання на Vercel](https://homework-38-pied.vercel.app/)
 
 ## 📄 Ліцензія
 
